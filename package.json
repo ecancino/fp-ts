@@ -1,0 +1,18 @@
+{
+  "name": "fp-ts",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@types/base-64": "^1.0.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "base-64": "^1.0.0",
+    "fp-ts": "^2.16.11",
+    "io-ts": "^2.2.22",
+    "ts-adt": "^2.1.2"
+  }
+}
